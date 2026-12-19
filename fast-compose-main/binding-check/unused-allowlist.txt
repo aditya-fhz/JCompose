@@ -1,0 +1,62 @@
+# Binding parameters that are declared but not read on purpose. Format: Binding.parameter
+detectTapGestures.onPress        # needs PressGestureScope (tryAwaitRelease)
+semantics.properties             # accessibility only, not shown in previews
+clearAndSetSemantics.properties  # accessibility only, not shown in previews
+dynamicLightColorScheme.context      # previews use the baseline scheme
+dynamicDarkColorScheme.context       # previews use the baseline scheme
+withContext.context                  # previews run the block where it is called
+calculateWindowSizeClass.activity    # the size comes from the preview frame
+addObserver.observer                 # the preview lifecycle never changes state
+removeObserver.observer              # the preview lifecycle never changes state
+getInsetsController.window             # previews have no Android window
+getInsetsController.view               # previews have no Android window
+setDecorFitsSystemWindows.window       # previews have no Android window
+setDecorFitsSystemWindows.decorFitsSystemWindows  # previews have no Android window
+enableEdgeToEdge.window                # previews have no Android window
+TextStyle.platformStyle                # platform styles change nothing in previews
+copy.platformStyle                     # platform styles change nothing in previews
+PlatformTextStyle.includeFontPadding   # Android-only, no effect in previews
+composed.inspectorInfo                 # for tools, not shown in previews
+BoundsTransform.transform              # previews don't animate shared elements
+sharedElement.sharedContentState                 # previews show one state, without shared-element animation
+sharedElement.animatedVisibilityScope            # previews show one state, without shared-element animation
+sharedElement.boundsTransform                    # previews show one state, without shared-element animation
+sharedElement.placeholderSize                    # previews show one state, without shared-element animation
+sharedElement.renderInOverlayDuringTransition    # previews show one state, without shared-element animation
+sharedElement.zIndexInOverlay                    # previews show one state, without shared-element animation
+sharedElement.clipInOverlayDuringTransition      # previews show one state, without shared-element animation
+sharedBounds.sharedContentState                  # previews show one state, without shared-element animation
+sharedBounds.animatedVisibilityScope             # previews show one state, without shared-element animation
+sharedBounds.enter                               # previews show one state, without shared-element animation
+sharedBounds.exit                                # previews show one state, without shared-element animation
+sharedBounds.boundsTransform                     # previews show one state, without shared-element animation
+sharedBounds.resizeMode                          # previews show one state, without shared-element animation
+sharedBounds.placeholderSize                     # previews show one state, without shared-element animation
+sharedBounds.renderInOverlayDuringTransition     # previews show one state, without shared-element animation
+sharedBounds.zIndexInOverlay                     # previews show one state, without shared-element animation
+sharedBounds.clipInOverlayDuringTransition       # previews show one state, without shared-element animation
+renderInSharedTransitionScopeOverlay.zIndexInOverlay   # previews draw no transition overlay
+renderInSharedTransitionScopeOverlay.renderInOverlay   # previews draw no transition overlay
+skipToLookaheadSize.enabled            # previews have no lookahead transition
+skipToLookaheadPosition.enabled        # previews have no lookahead transition
+animateEnterExit.enter                 # previews show the visible state
+animateEnterExit.exit                  # previews show the visible state
+animateEnterExit.label                 # previews show the visible state
+MaterialExpressiveTheme.motionScheme   # previews don't animate
+runBlocking.context                    # the block runs where it is called
+rememberSaveable.saver                 # previews don't save state
+rememberSaveable.key                   # previews don't save state
+BasicTextField.onTextLayout            # the state-based field's layout callback isn't needed in previews
+BasicSecureTextField.onTextLayout      # the state-based field's layout callback isn't needed in previews
+GoogleFont.bestEffort                  # previews download the font or use the default
+Provider.providerAuthority             # previews download from Google Fonts, not through a provider
+Provider.providerPackage               # previews download from Google Fonts, not through a provider
+Provider.certificates                  # previews download from Google Fonts, not through a provider
+Font.fontProvider                      # previews download from Google Fonts, not through a provider
+Builder.context                        # previews keep only the image request's data
+dragAndDropSource.drawDragDecoration   # previews don't drag
+dragAndDropSource.transferData         # previews don't drag
+dragAndDropTarget.shouldStartDragAndDrop # previews don't drag
+dragAndDropTarget.target               # previews don't drag
+SpanStyle.platformStyle                # platform styles change nothing in previews
+ParagraphStyle.platformStyle           # platform styles change nothing in previews
